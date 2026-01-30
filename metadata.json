@@ -1,0 +1,5 @@
+{
+  "name": "Linklelab_shortagent",
+  "description": "Veo 3とGemini 3 Proを使用して、一貫したキャラクター、ストーリー性のあるYouTubeショート動画を自動生成するエージェント。",
+  "requestFramePermissions": []
+}
